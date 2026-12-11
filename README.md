@@ -1,4 +1,4 @@
-#  Authy (changed to Nihon)
+#  Authy (changed to Nihon https://github.com/Pumpppt/Nihon)
 
 <div align="center">
 
