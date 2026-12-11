@@ -1,4 +1,4 @@
-#  Authy
+#  Authy (changed to Nihon)
 
 <div align="center">
 
